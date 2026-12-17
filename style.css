@@ -1,0 +1,6 @@
+#element6, .element7 { cursor: pointer; }
+.blue { background-color: blue; color: white; }
+.green { background-color: lime; color: black; }
+#images a { display: block; width: fit-content; max-width: 100%; }
+#images img { display: block; max-width: 100%; height: auto; margin-bottom: 8px; }
+.controls { margin-top: 8px; }
